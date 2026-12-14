@@ -58,6 +58,7 @@ component_src/      React/D3 source, webpack config, package.json
 assets/style.css    styling
 data/               UCI Bank Marketing full file, 10% sample, variable notes
 report/             IEEE report (LaTeX source, figures, PDF)
+data_prep           data preprocessing file
 ```
 
 
